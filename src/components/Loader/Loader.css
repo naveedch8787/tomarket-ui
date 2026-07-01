@@ -1,0 +1,32 @@
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 1300;
+}
+
+.logo-pulse {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  animation: pulse-grow 1.5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes pulse-grow {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

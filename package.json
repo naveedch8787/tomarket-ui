@@ -1,0 +1,97 @@
+{
+  "name": "to-market-ui",
+  "version": "2.2.0",
+  "private": true,
+  "author": "To Market",
+  "dependencies": {
+    "@emotion/cache": "11.10.8",
+    "@emotion/react": "^11.10.8",
+    "@emotion/styled": "^11.10.8",
+    "@mui/icons-material": "^5.15.14",
+    "@mui/material": "^5.12.3",
+    "@phosphor-icons/react": "2.0.15",
+    "@react-google-maps/api": "^2.19.3",
+    "@stripe/react-stripe-js": "^2.7.0",
+    "@stripe/stripe-js": "^3.3.0",
+    "ajv": "^8.16.0",
+    "apexcharts": "3.46.0",
+    "axios": "^1.7.2",
+    "chart.js": "4.3.0",
+    "chartjs-plugin-zoom": "^2.2.0",
+    "chroma-js": "2.4.2",
+    "date-fns": "^3.6.0",
+    "file-saver": "^2.0.5",
+    "formik": "^2.4.6",
+    "libphonenumber-js": "^1.11.20",
+    "prop-types": "15.8.1",
+    "react": "18.2.0",
+    "react-apexcharts": "1.4.1",
+    "react-chartjs-2": "5.2.0",
+    "react-confetti-explosion": "^2.1.2",
+    "react-csv-downloader": "^3.1.0",
+    "react-datepicker": "^8.4.0",
+    "react-dom": "18.2.0",
+    "react-dropzone": "^14.2.3",
+    "react-file-icon": "^1.5.0",
+    "react-ga4": "^2.1.0",
+    "react-github-btn": "1.4.0",
+    "react-jvectormap": "^0.0.16",
+    "react-mentions": "^4.4.10",
+    "react-meta-tags": "^1.0.1",
+    "react-phone-input-2": "^2.15.1",
+    "react-router-dom": "6.11.0",
+    "react-scripts": "5.0.1",
+    "react-stripe-checkout": "^2.6.3",
+    "react-table": "7.8.0",
+    "react-toastify": "^10.0.5",
+    "react-twemoji": "^0.6.0",
+    "recharts": "^2.13.3",
+    "serve": "^14.2.3",
+    "styled-components": "^6.1.19",
+    "stylis": "4.1.4",
+    "stylis-plugin-rtl": "2.1.1",
+    "xlsx": "^0.18.5",
+    "yup": "^1.1.1"
+  },
+  "scripts": {
+    "build": "react-scripts build",
+    "start": "serve -s build",
+    "heroku-postbuild": "npm run build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "install:clean": "rm -rf node_modules/ && rm -rf package-lock.json && npm install && npm start",
+    "prettier": "npx prettier --write .",
+    "start:dev": "PORT=3001 react-scripts start"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^8.10.0",
+    "eslint-plugin-import": "2.27.5",
+    "eslint-plugin-jsx-a11y": "6.7.1",
+    "eslint-plugin-prettier": "^4.2.1",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "4.6.0",
+    "prettier": "^2.8.8"
+  },
+  "overrides": {
+    "svgo": "3.0.2"
+  }
+}

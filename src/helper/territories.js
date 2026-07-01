@@ -1,0 +1,16 @@
+export const territories = [
+  { id: "american-samoa", name: "American Samoa" },
+  { id: "guam", name: "Guam" },
+  { id: "northern-mariana-islands", name: "Northern Mariana Islands" },
+  { id: "puerto-rico", name: "Puerto Rico" },
+  { id: "us-virgin-islands", name: "U.S. Virgin Islands" },
+  { id: "baker-island", name: "Baker Island" },
+  { id: "howland-island", name: "Howland Island" },
+  { id: "jarvis-island", name: "Jarvis Island" },
+  { id: "johnston-atoll", name: "Johnston Atoll" },
+  { id: "kingman-reef", name: "Kingman Reef" },
+  { id: "midway-atoll", name: "Midway Atoll" },
+  { id: "navassa-island", name: "Navassa Island" },
+  { id: "palmyra-atoll", name: "Palmyra Atoll" },
+  { id: "wake-island", name: "Wake Island" },
+];
